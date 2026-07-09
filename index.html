@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KanByx | Project Showcase</title>
+  <link rel="icon" type="image/png" href="Tab%20Logo.png">
+  <link rel="stylesheet" href="styles.css?v=kanbyx-polish">
+</head>
+<body>
+  <div class="page-glow"></div>
+
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="KanByx home">
+      <span class="brand-mark">
+        <img src="Logo.png" alt="" aria-hidden="true">
+      </span>
+      <span>KanByx</span>
+    </a>
+
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="#work">Projects</a>
+      <a href="#contact">Archive</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy reveal">
+        <p class="eyebrow">KanByx showcase</p>
+        <h1>KanByx is where my websites live.</h1>
+        <p class="hero-text">
+          A clean digital gallery for my finished projects: gaming websites, AI libraries, creative experiments, and useful web builds.
+        </p>
+        <div class="hero-actions">
+          <a class="button primary" href="#work">Explore projects</a>
+          <a class="button secondary" href="https://crashgamingarena.vercel.app/" target="_blank" rel="noopener">Open latest</a>
+        </div>
+        <div class="hero-tags" aria-label="Showcase focus">
+          <span>Scratch games</span>
+        <span>AI libraries</span>
+          <span>Responsive UI</span>
+        </div>
+      </div>
+
+      <div class="hero-panel reveal" aria-label="Featured project visual">
+        <div class="panel-frame">
+          <div class="panel-top">
+            <span>Featured build</span>
+            <strong>01</strong>
+          </div>
+          <div class="game-preview">
+            <div class="game-header">
+              <span></span>
+              <span></span>
+              <span></span>
+            </div>
+            <div class="game-screen">
+              <div class="screen-badge">Live</div>
+              <div class="game-title">Crash Gaming Arena</div>
+              <div class="game-grid">
+                <span></span><span></span><span></span><span></span>
+                <span></span><span></span><span></span><span></span>
+              </div>
+              <div class="game-controls">
+                <span></span>
+                <span></span>
+                <span></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="ticker" aria-label="KanByx project categories">
+      <div>
+        <span>Games from scratch</span>
+        <span>AI libraries</span>
+        <span>Creative UI</span>
+        <span>Responsive layouts</span>
+        <span>Live projects</span>
+        <span>KanByx archive</span>
+        <span>Games from scratch</span>
+        <span>AI libraries</span>
+        <span>Creative UI</span>
+        <span>Responsive layouts</span>
+        <span>Live projects</span>
+        <span>KanByx archive</span>
+      </div>
+    </section>
+
+    <section class="work-section" id="work">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Projects</p>
+        <h2>The live builds start here.</h2>
+      </div>
+
+      <div class="filter-bar reveal" aria-label="Project filters">
+        <button class="filter active" type="button" data-filter="all">All</button>
+        <button class="filter" type="button" data-filter="game">Games</button>
+        <button class="filter" type="button" data-filter="library">AI libraries</button>
+      </div>
+
+      <div class="project-grid">
+        <article class="project-card featured-card reveal" data-category="game">
+          <div class="project-media media-game">
+            <img src="CGA.jpg" alt="Crash Gaming Arena website thumbnail">
+            <span class="project-number">01</span>
+          </div>
+          <div class="project-info">
+            <p>Gaming website</p>
+            <h3>Crash Gaming Arena</h3>
+            <a href="https://crashgamingarena.vercel.app/" target="_blank" rel="noopener" aria-label="Open Crash Gaming Arena">Open project</a>
+          </div>
+        </article>
+
+        <article class="project-card reveal" data-category="library">
+          <div class="project-media media-library">
+            <img src="Ai%20vault.jpg" alt="Ai vault website thumbnail">
+            <span class="project-number">02</span>
+          </div>
+          <div class="project-info">
+            <p>AI library</p>
+            <h3>Ai vault</h3>
+            <a href="https://complete-ai-one.vercel.app/" target="_blank" rel="noopener" aria-label="Open Ai vault">Open project</a>
+          </div>
+        </article>
+
+        <article class="project-card reveal" data-category="game">
+          <div class="project-media media-game">
+            <img src="Shadow%20Slash.jpg" alt="Shadow Slash game thumbnail">
+            <span class="project-number">03</span>
+          </div>
+          <div class="project-info">
+            <p>Game</p>
+            <h3>Shadow Slash</h3>
+            <a href="https://scratch.mit.edu/projects/1330529428/fullscreen/" target="_blank" rel="noopener" aria-label="Open Shadow Slash">Open project</a>
+          </div>
+        </article>
+      </div>
+
+      <div class="empty-state" aria-live="polite">
+        <p>Projects for this lane are coming soon.</p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer" id="contact">
+    <div>
+      <p class="eyebrow">KanByx archive</p>
+      <h2>New gaming websites and AI libraries will keep joining this showcase.</h2>
+    </div>
+    <a class="button primary" href="#work">Back to projects</a>
+  </footer>
+
+  <script src="script.js?v=kanbyx-polish"></script>
+</body>
+</html>
